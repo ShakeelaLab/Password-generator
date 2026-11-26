@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+  </head>
+  <body>
+    <section class="outer-container">
+      <section class="inner-container">
+        <div class="center-container">
+          <h1><span class="highlight-white">Generate a </span><br><span class="highlight-green">random password</span></h1>
+          <h3>Never use an insecure password again.</h3>
+          <button onclick="generatePassword()" id="btn-generate">Generate passwords</button>
+          <div class="stroke"></div>
+          <div class="password-section">
+            <section id="first-generated"></section>
+            <section id="second-generated"></section>
+          </div>
+        </div>
+      </section>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

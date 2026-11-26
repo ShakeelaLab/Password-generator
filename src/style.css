@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Karla", arial, sans-serif;
+}
+
+.outer-container {
+  background-color: #1C1C1C;
+  width: 678px;
+  height: 678px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner-container {
+  background-color: #1F2937;
+  height: 550px;
+  width: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-container {
+  width: 450px;
+}
+
+h1 {
+  font-weight: 800;
+  margin-bottom: 10px;
+  line-height: 27px;
+}
+
+h3 {
+  color: white;
+  font-weight: 200;
+  margin-top: 0;
+}
+
+.highlight-white {
+  color: white;
+}
+
+.highlight-green {
+  color: #4ADF86;
+}
+
+#btn-generate {
+  font-family: inherit;
+  background-color: #10B981;
+  padding: 9px 17px 9px 15px;
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+.stroke {
+  border: 1px solid #2F3E53;
+  margin: 30px 0;
+}
+
+#first-generated, #second-generated {
+  background-color: #273549;
+  width: 211px;
+  height: 39px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4ADF86;
+  border-radius: 6px;
+}
+
+.password-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
